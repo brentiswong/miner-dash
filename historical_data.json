@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-20",
+    "hashrate_avg_24hr_thsec": "17417.61",
+    "earnings_btc": "0.00599523"
+  },
+  {
     "date": "2026-12-19",
     "hashrate_avg_24hr_thsec": "17772.32",
     "earnings_btc": "0.00633301"
